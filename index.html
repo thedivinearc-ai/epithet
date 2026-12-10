@@ -899,7 +899,7 @@ transform:rotate(-.5deg);
 <div class="pillar pillar-r" aria-hidden="true"></div>
 <div class="hero-top">
 <span class="hero-kicker">毎回ちがう20の質問で決まる、あなたの異名</span>
-<span class="hero-kicker update-kicker" style="border-color:#c0391f;color:#c0391f;background:rgba(192,57,31,.07)">更新！　2026/12/09 08:52（Ver 2.95）</span>
+<span class="hero-kicker update-kicker" style="border-color:#c0391f;color:#c0391f;background:rgba(192,57,31,.07)">更新！　2026/12/11 07:37（Ver 2.96）</span>
 </div>
 <div class="temple-frieze" aria-hidden="true"></div>
 <div class="temple-medallion" aria-hidden="true">
@@ -1058,6 +1058,10 @@ transform:rotate(-.5deg);
 <details class="how zone-map-details">
 <summary class="zone-map-summary">更新履歴</summary>
 <div class="zone-map-body">
+<p class="history-ver">Ver 2.96 の変更点</p>
+<ul class="history-list">
+<li>結果画面の制作ノートのリンク先を、宣伝記事「コードは書けない。でも、サイトもアプリも公開している」に変更しました</li>
+</ul>
 <p class="history-ver">Ver 2.95 の変更点</p>
 <ul class="history-list">
 <li>シークレットの共有文をわかりやすくしました</li>
@@ -1108,7 +1112,7 @@ transform:rotate(-.5deg);
 <p>まずは第1弾の無料記事からどうぞ → <a href="https://note.com/all_do_it_lab/n/nabe065d599ec" target="_blank" rel="noopener">第1弾の無料記事</a></p>
 </div>
 <p class="note">本診断は、少年マンガの異名(二つ名)に着想を得て作ったオリジナル診断です。シークレット要素は非公式のファン向け診断です。深く考えず、直感で選ぶのが一番当たります。</p>
-<p class="note">更新時刻：2026/12/09 08:52（Ver 2.95）</p>
+<p class="note">更新時刻：2026/12/11 07:37（Ver 2.96）</p>
 </section>
 
 <!-- ===== QUIZ ===== -->
@@ -1263,7 +1267,7 @@ transform:rotate(-.5deg);
 <div class="result-card" id="noteFunnelCard">
 <h3>制作ノート</h3>
 <p>この診断アプリは、AIと一緒に作りました。作り方や運用の裏側を、noteで読み物として公開しています。</p>
-<p><a href="https://note.com/all_do_it_lab" target="_blank" rel="noopener" id="noteFunnelLink">AI活用note「よく見かけるAI活用、全部試した。」を読む</a></p>
+<p><a href="https://note.com/all_do_it_lab/n/n54745b6f7c7e" target="_blank" rel="noopener" id="noteFunnelLink">「コードは書けない。でも、サイトもアプリも公開している」を読む（note）</a></p>
 </div>
 
 <div class="result-card" id="collectionCard">
@@ -1308,7 +1312,7 @@ transform:rotate(-.5deg);
 <button type="button" class="btn-ghost" id="recordsBackBtn">戻る</button>
 </section>
 
-<p class="note" style="margin-top:28px">更新時刻：2026/12/09 08:52（Ver 2.95）</p>
+<p class="note" style="margin-top:28px">更新時刻：2026/12/11 07:37（Ver 2.96）</p>
 <p class="note">Since 2026/11/24 ／ Web公開：2026/11/26</p>
 <p class="note shrine-count hidden" id="shrineCount"></p>
 
@@ -12626,7 +12630,7 @@ ctx.fillStyle = "#c0391f";
 ctx.fillText("#異名授与式", W - 56, H - 46);
 ctx.font = "700 20px 'Zen Kaku Gothic New', sans-serif";
 ctx.fillStyle = "rgba(43,33,19,.55)";
-ctx.fillText("Ver 2.95", W - 56, H - 76);
+ctx.fillText("Ver 2.96", W - 56, H - 76);
 return canvas;
 }
 
@@ -12997,7 +13001,7 @@ $("shareXBtn").addEventListener("click", shareOnX);
 const noteFunnelLinkEl = $("noteFunnelLink");
 if (noteFunnelLinkEl) noteFunnelLinkEl.addEventListener("click", () => {
   if (typeof gtag !== "function") return;
-  try { gtag("event", "note_click", { dest: "all_do_it_lab_top", from: "result" }); } catch (e) {}
+  try { gtag("event", "note_click", { dest: "promo_article_n54745b6f7c7e", from: "result" }); } catch (e) {}
 });
 $("shareLineBtn").addEventListener("click", shareOnLine);
 $("shareSheetBtn").addEventListener("click", shareViaSheet);
